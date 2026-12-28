@@ -1,6 +1,6 @@
 # AX-12A first experiments
 
-Early Python scripts for the Dynamixel AX-12A servo. Later work is in [Dynamixel_AX-12A](https://github.com/Sonali324/Dynamixel_AX-12A).
+Early Python scripts for the Dynamixel AX-12A servo. Later work is in [Dynamixel_AX-12A](https://github.com/chsonalipatra/Dynamixel_AX-12A).
 
 | Script | What it does |
 |---|---|
